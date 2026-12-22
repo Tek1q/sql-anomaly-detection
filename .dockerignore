@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!app.py
+!sql/
+!sql/setup.sql
+!sql/detect.sql
