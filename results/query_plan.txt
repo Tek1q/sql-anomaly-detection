@@ -1,0 +1,69 @@
+macOS-15.7.7-arm64-arm-64bit-Mach-O Python 3.14.4 SQLite 3.50.4
+
+1000 rows
+detect.sql
+(2, 0, 0, 'CO-ROUTINE history')
+(6, 2, 0, 'CO-ROUTINE (subquery-5)')
+(11, 6, 0, 'CO-ROUTINE (subquery-6)')
+(14, 11, 215, 'SCAN measurements')
+(55, 6, 216, 'SCAN (subquery-6)')
+(161, 2, 216, 'SCAN (subquery-5)')
+(235, 0, 216, 'SCAN history')
+(318, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+SELECT ts,value FROM sample INDEXED BY sensor_time
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(3, 0, 50, 'SEARCH sample USING INDEX sensor_time (sensor_id=? AND ts>? AND ts<?)')
+SELECT ts,value FROM sample NOT INDEXED
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(2, 0, 216, 'SCAN sample')
+
+10000 rows
+detect.sql
+(2, 0, 0, 'CO-ROUTINE history')
+(6, 2, 0, 'CO-ROUTINE (subquery-5)')
+(11, 6, 0, 'CO-ROUTINE (subquery-6)')
+(14, 11, 215, 'SCAN measurements')
+(55, 6, 216, 'SCAN (subquery-6)')
+(161, 2, 216, 'SCAN (subquery-5)')
+(235, 0, 216, 'SCAN history')
+(318, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+SELECT ts,value FROM sample INDEXED BY sensor_time
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(3, 0, 50, 'SEARCH sample USING INDEX sensor_time (sensor_id=? AND ts>? AND ts<?)')
+SELECT ts,value FROM sample NOT INDEXED
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(2, 0, 216, 'SCAN sample')
+
+100000 rows
+detect.sql
+(2, 0, 0, 'CO-ROUTINE history')
+(6, 2, 0, 'CO-ROUTINE (subquery-5)')
+(11, 6, 0, 'CO-ROUTINE (subquery-6)')
+(14, 11, 215, 'SCAN measurements')
+(55, 6, 216, 'SCAN (subquery-6)')
+(161, 2, 216, 'SCAN (subquery-5)')
+(235, 0, 216, 'SCAN history')
+(318, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+SELECT ts,value FROM sample INDEXED BY sensor_time
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(3, 0, 50, 'SEARCH sample USING INDEX sensor_time (sensor_id=? AND ts>? AND ts<?)')
+SELECT ts,value FROM sample NOT INDEXED
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(2, 0, 216, 'SCAN sample')
+
+1000000 rows
+detect.sql
+(2, 0, 0, 'CO-ROUTINE history')
+(6, 2, 0, 'CO-ROUTINE (subquery-5)')
+(11, 6, 0, 'CO-ROUTINE (subquery-6)')
+(14, 11, 215, 'SCAN measurements')
+(55, 6, 216, 'SCAN (subquery-6)')
+(161, 2, 216, 'SCAN (subquery-5)')
+(235, 0, 216, 'SCAN history')
+(318, 0, 0, 'USE TEMP B-TREE FOR ORDER BY')
+SELECT ts,value FROM sample INDEXED BY sensor_time
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(3, 0, 50, 'SEARCH sample USING INDEX sensor_time (sensor_id=? AND ts>? AND ts<?)')
+SELECT ts,value FROM sample NOT INDEXED
+WHERE sensor_id='T-01' AND ts >= '2026-01-01 10:00:00' AND ts < '2026-01-01 11:00:00'
+(2, 0, 216, 'SCAN sample')
